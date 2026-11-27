@@ -1,0 +1,1 @@
+The deploy went out on a Friday and nothing broke. Nobody noticed, nobody clapped - and that quiet is exactly the point.
